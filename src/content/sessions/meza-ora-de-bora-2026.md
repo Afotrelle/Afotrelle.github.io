@@ -1,7 +1,7 @@
 ---
 title: "Meza Ora de Bora 2026"
 type: "Regatta/Sistiana"
-summary: '🔴 No Date Yet'
+summary: '🟢 31 Oct 2026'
 publishedAt: 2026-10-09
 ---
 
