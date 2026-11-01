@@ -2,7 +2,7 @@
 title: "Meza Ora de Bora 2026"
 slug: meza-ora-de-bora-2026
 type: "Regata / Sistiana"
-summary: "🔴 Data da definire"
+summary: "🟢 31 Ott 2026"
 publishedAt: 2026-10-09
 ---
 
