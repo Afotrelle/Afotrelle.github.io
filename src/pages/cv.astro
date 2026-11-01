@@ -34,7 +34,15 @@ import SiteHeader from '../components/SiteHeader.astro';
       <section class="cv-section">
         <h2>Profile</h2>
         <div class="cv-section-content">
-          <p>MSc graduate in Data Science with experience in video understanding and model robustness, interested in extending towards multimodal models for world modeling and embodied AI.</p>
+          <p>MSc graduate in Data Science with research experience in adversarial ML and video understanding. Interested in exploring model vulnerabilities in order to develop more robust and trustworthy computer vision and multimodal systems.</p>
+        </div>
+      </section>
+
+      <section class="cv-section">
+        <h2>Research interests</h2>
+        <div class="cv-section-content">
+          <p>Robust and trustworthy ML • Adversarial ML • Video understanding • Computer vision • Multimodal foundation models • Interpretability</p>
+          <p>A detailed description of my projects is available at <a href="https://afotrelle.github.io/projects/">afotrelle.github.io/projects</a> </p>
         </div>
       </section>
 
@@ -54,7 +62,7 @@ import SiteHeader from '../components/SiteHeader.astro';
               </div>
               <span class="cv-timeline-dot" aria-hidden="true"></span>
               <div class="cv-timeline-content">
-                <h3>MSc. in Data Science (curriculum: Machine Learning for Intelligent Systems)</h3>
+                <h3>MSc in Data Science (curriculum: Machine Learning for Intelligent Systems)</h3>
                 <p class="cv-entry-detail">Data Science / Deep Learning / Computer Vision / Reinforcement Learning / Natural Language Processing</p>
                 <ul>
                   <li>Grade: 110/110</li>
@@ -78,7 +86,9 @@ import SiteHeader from '../components/SiteHeader.astro';
                   <p class="cv-entry-detail">Adversarial ML / Robustness / Video Understanding / Optimization</p>
                   <ul>
                     <li>Supervisors: Prof. Lamberto Ballan, Prof. Marco Fiorucci</li>
-                    <li>Implemented novel sparse video adversarial attacks via ℓ0- and ℓ1-constrained optimization against ConvLSTM, I3D and VideoMAE models</li>
+                    <li>Developed pixel-level sparse adversarial attacks for video action-recognition models using ℓ0- and ℓ1-constrained PGD, evaluated on Conv+LSTM, I3D and VideoMAE architectures.</li>
+                    <li>Compared global and frame-wise perturbation-budget allocation, analysing attack effectiveness, computational cost, and architecture-dependent perturbation patterns.</li>
+                    <li>Achieved over 96% fooling rate while perturbing only 1% of pixels, trading a 3-percentage-point reduction in fooling rate against DeepSAVA for 99% fewer perturbed pixels.</li>
                   </ul>
                 </div>
               </article>
@@ -96,7 +106,7 @@ import SiteHeader from '../components/SiteHeader.astro';
               </div>
               <span class="cv-timeline-dot" aria-hidden="true"></span>
               <div class="cv-timeline-content">
-                <h3>BSc. in Statistics</h3>
+                <h3>BSc in Statistics</h3>
                 <p class="cv-entry-detail">Inferential &amp; Descriptive Statistics / Probability Theory / Statistical Modeling / Data Analysis</p>
                 <ul>
                   <li>Grade: 95/110</li>
@@ -130,20 +140,12 @@ import SiteHeader from '../components/SiteHeader.astro';
                 <div class="cv-timeline-content">
                   <h4>Crew Coordinator</h4>
                   <ul>
-                    <li>Lead the Crews Sector of the university sailing team, collaborating to build a sustainable boat and winning the 1001VelaCup competition in 2023.</li>
+                    <li>Led the Crews Sector of the university sailing team and contributed to the development of a sustainable boat; the team won the 1001VelaCup in 2023.</li>
                   </ul>
                 </div>
               </article>
             </div>
           </article>
-        </div>
-      </section>
-
-      <section class="cv-section">
-        <h2>Research interests</h2>
-        <div class="cv-section-content">
-          <p>Video understanding • 3D vision • World models • Embodied AI • Robustness • Interpretability</p>
-          <p>An in-depth list of my projects is available at <a href="https://afotrelle.github.io/projects/">afotrelle.github.io/projects</a> </p>
         </div>
       </section>
 
@@ -563,6 +565,14 @@ import SiteHeader from '../components/SiteHeader.astro';
       gap: 8mm;
       padding: 4mm 0;
       break-inside: avoid;
+    }
+
+    .cv-timeline-section {
+      break-inside: auto;
+    }
+
+    .cv-timeline-section > h2 {
+      break-after: avoid;
     }
 
     .cv-timeline {

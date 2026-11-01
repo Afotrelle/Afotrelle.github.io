@@ -100,7 +100,7 @@ import SiteHeader from '../../components/SiteHeader.astro';
                 <p class="cv-entry-detail">Statistica inferenziale e descrittiva / Teoria della probabilità / Modelli statistici / Analisi dei dati</p>
                 <ul>
                   <li>Voto: 95/110</li>
-                  <li>Tesi: «Cambiamenti climatici e venti estremi: applicazione dello statistical downscaling a diversi scenari climatici nel Nord Italia»</li>
+                  <li>Tesi: «Cambiamenti climatici e venti estremi: un applicazione dello statistical downscaling a diversi scenari climatici nel Nord Italia»</li>
                 </ul>
               </div>
             </div>
@@ -563,6 +563,14 @@ import SiteHeader from '../../components/SiteHeader.astro';
       gap: 8mm;
       padding: 4mm 0;
       break-inside: avoid;
+    }
+
+    .cv-timeline-section {
+      break-inside: auto;
+    }
+
+    .cv-timeline-section > h2 {
+      break-after: avoid;
     }
 
     .cv-timeline {
